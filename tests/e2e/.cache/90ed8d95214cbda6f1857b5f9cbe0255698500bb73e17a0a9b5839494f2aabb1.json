@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T04:47:27.856Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Ana Torres\" into textbox \"Nombre\"",
+        "target": {
+          "role": "textbox",
+          "name": "Nombre",
+          "placeholder": "Tu nombre"
+        },
+        "value": "Ana Torres"
+      },
+      {
+        "name": "type",
+        "summary": "type \"3001234567\" into textbox \"Teléfono / WhatsApp\"",
+        "target": {
+          "role": "textbox",
+          "name": "Teléfono / WhatsApp",
+          "placeholder": "+57 300 000 0000"
+        },
+        "value": "3001234567"
+      },
+      {
+        "name": "select",
+        "summary": "select \"Matcha y Yuzu\" in combobox \"Sabor o box\"",
+        "target": {
+          "role": "combobox",
+          "name": "Sabor o box"
+        },
+        "value": "Matcha y Yuzu"
+      },
+      {
+        "name": "type",
+        "summary": "type \"2\" into spinbutton \"Cantidad\"",
+        "target": {
+          "role": "spinbutton",
+          "name": "Cantidad"
+        },
+        "value": "2"
+      },
+      {
+        "name": "tap",
+        "summary": "tap textbox \"Fecha de entrega\"",
+        "target": {
+          "role": "textbox",
+          "name": "Fecha de entrega"
+        }
+      },
+      {
+        "name": "tool",
+        "summary": "tool type (run-time value)",
+        "derived": "pixels"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Reservar ahora\"",
+        "target": {
+          "role": "button",
+          "name": "Reservar ahora"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "explore-and-reserve.e2e.ts::explore-and-reserve",
+      "targetId": "web",
+      "instructionDigest": "10d50887a8a9b30eda789656470a7f50c5d630766ec3428a8d929be3670a41e5",
+      "paramsDigest": "607260e67141b63909b39be83be89b0297caf5c83abeec7d953dc3cf4d61de57",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled the reservation form (Ana Torres, 3001234567, Matcha y Yuzu, 2 portions, delivery date 2026-12-03 = 3 days after Mon Nov 30 2026) and pressed \"Reservar ahora\". The app showed \"¡Reserva recibida!\" with the summary \"• 2 × Matcha y Yuzu • Fecha de entrega: jueves, 3 de diciembre • A nombre de: …",
+    "startPath": "/#colecciones",
+    "endPath": "/#colecciones",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "¡Reserva recibida!"
+      },
+      {
+        "text": "Guardamos tu pedido. Para confirmarlo y coordinar la entrega, continúa la conversación por WhatsApp."
+      },
+      {
+        "text": "Hola Komorebi Aireado, me gustaría reservar: • 2 × Matcha y Yuzu • Fecha de entrega: jueves, 3 de diciembre • A nombre de: Ana Torres"
+      },
+      {
+        "role": "link",
+        "name": "Continuar por WhatsApp"
+      },
+      {
+        "role": "button",
+        "name": "Hacer otra reserva"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Reserva"
+      },
+      {
+        "role": "heading",
+        "name": "Reserva tu porción"
+      },
+      {
+        "role": "listitem",
+        "name": "· Porciones individuales de 90 g"
+      },
+      {
+        "role": "listitem",
+        "name": "· Entrega en cadena de frío en Bogotá y alrededores"
+      },
+      {
+        "role": "listitem",
+        "name": "· Confirmación directa por WhatsApp"
+      },
+      {
+        "text": "Nombre"
+      },
+      {
+        "role": "textbox",
+        "name": "Nombre",
+        "placeholder": "Tu nombre"
+      },
+      {
+        "text": "Teléfono / WhatsApp"
+      }
+    ],
+    "endWaitMs": 11410,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

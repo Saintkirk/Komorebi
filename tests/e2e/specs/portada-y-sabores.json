@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "portada-y-sabores",
+    "kind": "interactive",
+    "goal": "Recorrer la portada, ver la cobertura y abrir un sabor con su imagen",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "steps": [
+      "Open the home page",
+      "Open the Beterraga y Cacao flavor",
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectNoText": "Bogotá"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Pastelería botánica"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Providencia, Vitacura y Las Condes"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Beterraga y Cacao"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "beterraga asada y cacao"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Box Degustación"
+      }
+    ]
+  }
+}

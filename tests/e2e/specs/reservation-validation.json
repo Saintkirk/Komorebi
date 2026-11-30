@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "reservation-validation",
+    "kind": "interactive",
+    "goal": "El formulario de reserva rechaza un envío vacío y una fecha de entrega menor a 24 horas",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Press Reservar in the reservation form with every field empty, which the app rejects"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Reservar"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "24 horas"
+      }
+    ]
+  }
+}

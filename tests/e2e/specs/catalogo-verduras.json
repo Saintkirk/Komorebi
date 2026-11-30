@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "catalogo-verduras",
+    "kind": "interactive",
+    "goal": "La home muestra los cinco sabores de verdura de 90 g y el detalle de un sabor muestra su nombre, descripción e ingredientes de verdura",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Colecciones section",
+      "Open the Beterraga y Cacao flavor",
+      "Go back to the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Beterraga y Cacao"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Zapallo y Canela"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Zanahoria y Naranja"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Espinaca y Limón"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Remolacha y Frambuesa"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Matcha"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Pistacho"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Beterraga y Cacao"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ingredientes"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "beterraga asada"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Komorebi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "flows": {
+    "boxes-verduras": {
+      "plan": [
+        "21e7338b5d7feb93",
+        "55512b1e5e096583",
+        "709396668b515dee",
+        "a13bdeaa19366ccb",
+        "fa9d07962afcf20d"
+      ],
+      "last": "passed"
+    },
+    "catalogo-verduras": {
+      "plan": [
+        "03996eb6d3d60a18",
+        "0749f1aaf8cd92c3",
+        "119ca0d8667f98d2",
+        "3c706339979d6f86",
+        "47747f0e10c36d38",
+        "4bee97f729687f8f",
+        "9ee6496e7b939e89",
+        "ab26eac31774783e",
+        "bb1467a157dc132e",
+        "c4e4f590e38fce28"
+      ],
+      "last": "passed"
+    },
+    "collection-images-visible": {
+      "plan": [
+        "2ad0f4fb7df149f8",
+        "6560d5d1be473e0a",
+        "6961ab480ea75dad",
+        "a7d1cd2d6e7b1a32"
+      ],
+      "last": "passed"
+    },
+    "copy-verduras": {
+      "plan": [
+        "1308518f1f887072",
+        "2d6bfc3ff251e0f8",
+        "3bcaa04883e899e2",
+        "603e4a8d149392c4",
+        "6268cec84b26e8b7",
+        "d7e55d8362144f65",
+        "dca507d71d336733"
+      ],
+      "last": "passed"
+    },
+    "faq-and-navigation": {
+      "plan": [
+        "24c371750cfa6176",
+        "2b5111b05886592d",
+        "2b893d7932c9d7ae",
+        "589783b99b4d1286",
+        "847c807a25d48244",
+        "9188e148048e8cfa",
+        "c344d363571c98a2"
+      ],
+      "last": "passed"
+    },
+    "portada-y-sabores": {
+      "plan": [
+        "2ad0f4fb7df149f8",
+        "52e99e4a433a68f6",
+        "5f5f09378d0f40e0",
+        "6560d5d1be473e0a",
+        "6961ab480ea75dad",
+        "7eb8542555e32981",
+        "98098648991d3da7",
+        "a7d1cd2d6e7b1a32",
+        "d898e45f3de138c8",
+        "f9ea40a5cdc9fe6f"
+      ],
+      "last": "passed"
+    },
+    "reserva-rechazada": {
+      "plan": [
+        "09b6a591e9b0a384",
+        "2140d7eac66899e6",
+        "64376d3263ef70a4",
+        "897312061e0e6c89",
+        "d2b9c4828afb00fa"
+      ],
+      "last": "passed"
+    },
+    "reserva-valida": {
+      "plan": [
+        "09b6a591e9b0a384",
+        "52e99e4a433a68f6",
+        "897312061e0e6c89",
+        "d2b9c4828afb00fa",
+        "ec495d92a98e86c2"
+      ],
+      "last": "failed"
+    },
+    "reserva-whatsapp": {
+      "plan": [
+        "d2ddebeccce35ab0",
+        "f6a535c9dd5e4bb1"
+      ],
+      "last": "passed"
+    },
+    "reservation-validation": {
+      "plan": [
+        "33c573032f5b5849",
+        "c9a2567f057c1376",
+        "fbbdbb91b0cbab64"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "faq-and-navigation",
+    "reservation-validation",
+    "catalogo-verduras",
+    "boxes-verduras",
+    "copy-verduras",
+    "reserva-whatsapp",
+    "portada-y-sabores",
+    "reserva-valida",
+    "reserva-rechazada",
+    "collection-images-visible"
+  ]
+}

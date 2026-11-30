@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T05:05:07.160Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Ana Pérez\" into textbox \"Nombre\"",
+        "target": {
+          "role": "textbox",
+          "name": "Nombre",
+          "placeholder": "Tu nombre"
+        },
+        "value": "Ana Pérez"
+      },
+      {
+        "name": "type",
+        "summary": "type \"+57 300 1234567\" into textbox \"Teléfono / WhatsApp\"",
+        "target": {
+          "role": "textbox",
+          "name": "Teléfono / WhatsApp",
+          "placeholder": "+57 300 000 0000"
+        },
+        "value": "+57 300 1234567"
+      },
+      {
+        "name": "select",
+        "summary": "select \"Matcha y Yuzu\" in combobox \"Sabor o box\"",
+        "target": {
+          "role": "combobox",
+          "name": "Sabor o box"
+        },
+        "value": "Matcha y Yuzu"
+      },
+      {
+        "name": "type",
+        "summary": "type \"2030-06-15\" into textbox \"Fecha de entrega\"",
+        "target": {
+          "role": "textbox",
+          "name": "Fecha de entrega"
+        },
+        "value": "2030-06-15"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Reservar ahora\"",
+        "target": {
+          "role": "button",
+          "name": "Reservar ahora"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "reserva-whatsapp.e2e.ts::reserva-whatsapp",
+      "targetId": "web",
+      "instructionDigest": "a8f88025afda9f9bbea718b08bbfc7f093ba68e958cdbab08d3600e271d25358",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled the reservation form (Nombre: Ana Pérez, Teléfono: +57 300 1234567, Sabor: Matcha y Yuzu, Fecha de entrega: 2030-06-15) and pressed \"Reservar ahora\". The app accepted it and shows \"¡Reserva recibida!\" with the summary \"1 × Matcha y Yuzu • Fecha de entrega: sábado, 15 de junio • A nombre de: …",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "¡Reserva recibida!"
+      },
+      {
+        "text": "Guardamos tu pedido. Para confirmarlo y coordinar la entrega, continúa la conversación por WhatsApp."
+      },
+      {
+        "text": "Hola Komorebi Aireado, me gustaría reservar: • 1 × Matcha y Yuzu • Fecha de entrega: sábado, 15 de junio • A nombre de: Ana Pérez"
+      },
+      {
+        "role": "link",
+        "name": "Continuar por WhatsApp"
+      },
+      {
+        "role": "button",
+        "name": "Hacer otra reserva"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Reserva"
+      },
+      {
+        "role": "heading",
+        "name": "Reserva tu porción"
+      },
+      {
+        "role": "listitem",
+        "name": "· Porciones individuales de 90 g"
+      },
+      {
+        "role": "listitem",
+        "name": "· Entrega en cadena de frío en Bogotá y alrededores"
+      },
+      {
+        "role": "listitem",
+        "name": "· Confirmación directa por WhatsApp"
+      },
+      {
+        "text": "Nombre"
+      },
+      {
+        "role": "textbox",
+        "name": "Nombre",
+        "placeholder": "Tu nombre"
+      },
+      {
+        "text": "Escribe tu nombre."
+      }
+    ],
+    "endWaitMs": 11175,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

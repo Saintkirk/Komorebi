@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "flows": {
+    "boxes-verduras": {
+      "flowId": "boxes-verduras",
+      "specDigest": "3c826f460c01724155e8ff7541405b5942e92b074ba6b6446ffb8a2233bdb408",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:15:19.223Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "catalogo-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "ranWith": [
+        "catalogo-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "catalogo-verduras": {
+      "flowId": "catalogo-verduras",
+      "specDigest": "c8bc2f4e9fe692cdf4d79070035846eb9fb9e231454067aa8fca77d1b35ec372",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:30:11.772Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "e04aacad18b2826504e63cc5621abb3acf91631ef23ad9b22147f23a004a6780.json",
+        "ceb15226375f556acea4cc7c9ee7432b672f37f98b727bf9da0c8bf88f84d4f5.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "ranWith": [
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/",
+        "/sabores/matcha-y-yuzu"
+      ],
+      "readOnly": true
+    },
+    "collection-images-visible": {
+      "flowId": "collection-images-visible",
+      "specDigest": "6d191789d9846b70b56cb6857dfc0600d4e1f158408034b1f07dca61076679c8",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:38:48.457Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        1
+      ],
+      "ranAfter": [
+        "portada-y-sabores",
+        "reserva-rechazada"
+      ],
+      "ranWith": [
+        "portada-y-sabores",
+        "reserva-rechazada",
+        "reserva-valida"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "copy-verduras": {
+      "flowId": "copy-verduras",
+      "specDigest": "97721c4c95938a11727c3e74fe5d65c7d9376b0c8fa3eab5f6dd52db64cebc04",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:15:19.223Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        1,
+        2
+      ],
+      "ranAfter": [
+        "boxes-verduras",
+        "catalogo-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "ranWith": [
+        "boxes-verduras",
+        "catalogo-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "faq-and-navigation": {
+      "flowId": "faq-and-navigation",
+      "specDigest": "41660ee9083b3aed650b9777eef694e4f1f3f6932f40dd5d20993c901bf54367",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T04:46:15.133Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        0,
+        1,
+        2
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "portada-y-sabores": {
+      "flowId": "portada-y-sabores",
+      "specDigest": "4553932a1c804fac28dcfc998abb9aa5b3e6a29aa340d870a66c806309a41aaf",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:30:11.780Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "1946184afe17df1b6f832516e5d7dade11e85185e283a27f69f7007330da4e32.json",
+        "dfb5467da5fde5e893da8d8539eecf202987cba2797e2fe8a822236c20645521.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/",
+        "/sabores/matcha-y-yuzu"
+      ],
+      "readOnly": true
+    },
+    "reserva-rechazada": {
+      "flowId": "reserva-rechazada",
+      "specDigest": "0e375144686911d416a4f71c798f4d73f3bc865232030aa6424e97eeb292a085",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:41:16.284Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "c3b8f3844e170758c2a5afa36b1e13bc5ae03a9b9295b4b99b1ab2a0340c4743.json",
+        "5eb917a3efdad46131a7e61c3f7b5ba9ebf96e9193f7a841541ac1a14ce095da.json"
+      ],
+      "ranAfter": [
+        "portada-y-sabores"
+      ],
+      "ranWith": [
+        "portada-y-sabores",
+        "reserva-valida"
+      ]
+    },
+    "reserva-valida": {
+      "flowId": "reserva-valida",
+      "specDigest": "9ba9f798c6534de53268561312dd7bdc3f10061ec050e6c2fb7039efd6b54947",
+      "status": "record-failed",
+      "recordedAt": "2026-11-30T05:41:16.282Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "quarantined": true,
+      "quarantineFailure": "at steps[1] (\"Reserve a flavor with the name Ana Pérez, the phone 912345678, the flavor Beterraga y Cacao, quantity 2 and a delivery date two days from today, and press the reserve button\"): act ACTION_FAILED: agent.act failed: Filled Nombre \"Ana Pérez\", Teléfono 912345678, flavor Beterraga y Cacao, Cantidad 2, and delivery date 2026-02-14 (two days from today), then pressed \"Reservar ahora\". The…"
+    },
+    "reserva-whatsapp": {
+      "flowId": "reserva-whatsapp",
+      "specDigest": "c1a39654d2aceecf60c575acac631d2acd6658423462c00ec8eb4cd4fd6b7b6c",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T05:15:19.224Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "3a1fe3f50201bd658be76a54651ffa35f1fb77ca52768bf264e2d4e881b92c44.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "boxes-verduras",
+        "catalogo-verduras",
+        "copy-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "ranWith": [
+        "boxes-verduras",
+        "catalogo-verduras",
+        "copy-verduras",
+        "faq-and-navigation",
+        "reservation-validation"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "reservation-validation": {
+      "flowId": "reservation-validation",
+      "specDigest": "3d75530874a53e337358a61e42ae587e788063d48d0dd62ca783aae19b7f58df",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T04:56:57.885Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "6ef7e5f072ac80c0eaf480da75c617b5c01e18606a96ab6ccaa2d46efc10bbba.json"
+      ],
+      "ranAfter": [
+        "faq-and-navigation"
+      ],
+      "ranWith": [
+        "faq-and-navigation"
+      ],
+      "passedTree": "878c4a88c13952ec726f1552df24fb9afdeeb112",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    }
+  }
+}

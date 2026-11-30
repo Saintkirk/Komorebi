@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "collection-images-visible",
+    "kind": "interactive",
+    "goal": "La portada muestra las cinco tarjetas de sabores y las cajas con sus imágenes",
+    "requirementIndexes": [
+      1,
+      2
+    ],
+    "acceptanceCriteriaIndexes": [
+      1,
+      2
+    ],
+    "steps": [
+      "Open the home page",
+      "Open the Colecciones section"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Beterraga y Cacao"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Zapallo y Canela"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Zanahoria y Naranja"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Espinaca y Limón"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Remolacha y Frambuesa"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Box Degustación"
+      }
+    ]
+  }
+}

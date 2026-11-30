@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "reserva-whatsapp",
+    "kind": "interactive",
+    "goal": "La reserva por WhatsApp sigue funcionando con los nuevos sabores y boxes y el CTA de WhatsApp permanece visible",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Reservar section",
+      "Choose the Beterraga y Cacao flavor and press Reservar"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Reservar"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "WhatsApp"
+      }
+    ]
+  }
+}

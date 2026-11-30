@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "faq-and-navigation",
+    "kind": "interactive",
+    "goal": "Las preguntas frecuentes se despliegan y la navegación lleva a cada sección",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the FAQ section",
+      "Press the first question in the FAQ",
+      "Press the Cómo funciona link in the navigation"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Preguntas frecuentes"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "24"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Haces tu pedido"
+      }
+    ]
+  }
+}

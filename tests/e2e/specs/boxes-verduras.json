@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "boxes-verduras",
+    "kind": "interactive",
+    "goal": "Los tres boxes de regalo listan porciones de 90 g con sabores de verdura y sus descripciones mencionan verduras",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Boxes de regalo section"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Box Degustación"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Box Botánico"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Box Celebración"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "verduras"
+      }
+    ]
+  }
+}

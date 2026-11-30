@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T04:47:38.592Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Ana Torres\" into textbox \"Nombre\"",
+        "target": {
+          "role": "textbox",
+          "name": "Nombre",
+          "placeholder": "Tu nombre"
+        },
+        "value": "Ana Torres"
+      },
+      {
+        "name": "type",
+        "summary": "type \"3001234567\" into textbox \"Teléfono / WhatsApp\"",
+        "target": {
+          "role": "textbox",
+          "name": "Teléfono / WhatsApp",
+          "placeholder": "+57 300 000 0000"
+        },
+        "value": "3001234567"
+      },
+      {
+        "name": "select",
+        "summary": "select \"Matcha y Yuzu\" in combobox \"Sabor o box\"",
+        "target": {
+          "role": "combobox",
+          "name": "Sabor o box"
+        },
+        "value": "Matcha y Yuzu"
+      },
+      {
+        "name": "tap",
+        "summary": "tap textbox \"Fecha de entrega\"",
+        "target": {
+          "role": "textbox",
+          "name": "Fecha de entrega"
+        }
+      },
+      {
+        "name": "tool",
+        "summary": "tool type (run-time value)",
+        "derived": "pixels"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Reservar ahora\"",
+        "target": {
+          "role": "button",
+          "name": "Reservar ahora"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "reservation-validation.e2e.ts::reservation-validation",
+      "targetId": "web",
+      "instructionDigest": "41061ce2c4fa63b377bdd782be62d7f3159a50162ce9bd7a9af7b680c21d94f3",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled the reservation with Ana Torres, 3001234567, Matcha y Yuzu, quantity 1, and delivery date 2026-06-15, then pressed \"Reservar ahora\". The app rejected it: the name, phone and flavor errors cleared, and the date field now shows \"La entrega requiere al menos 24 h de anticipación.\"",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "textbox",
+        "name": "Nombre",
+        "placeholder": "Tu nombre",
+        "value": "Ana Torres"
+      },
+      {
+        "role": "textbox",
+        "name": "Teléfono / WhatsApp",
+        "placeholder": "+57 300 000 0000",
+        "value": "3001234567"
+      },
+      {
+        "role": "option",
+        "name": "Selecciona una opción"
+      },
+      {
+        "role": "option",
+        "name": "Matcha y Yuzu",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "combobox",
+        "name": "Sabor o box",
+        "value": "flavor:1"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Nombre",
+        "placeholder": "Tu nombre"
+      },
+      {
+        "text": "Escribe tu nombre."
+      },
+      {
+        "role": "textbox",
+        "name": "Teléfono / WhatsApp",
+        "placeholder": "+57 300 000 0000"
+      },
+      {
+        "text": "Indica tu teléfono o WhatsApp."
+      },
+      {
+        "role": "option",
+        "name": "Selecciona una opción",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "option",
+        "name": "Matcha y Yuzu"
+      },
+      {
+        "text": "Elige un sabor o un box."
+      },
+      {
+        "role": "textbox",
+        "name": "Fecha de entrega"
+      }
+    ],
+    "endWaitMs": 11206,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "reserva-rechazada",
+    "kind": "interactive",
+    "goal": "Una reserva con fecha de mañana o con nombre vacío se rechaza sin confirmación",
+    "requirementIndexes": [
+      5,
+      6,
+      7
+    ],
+    "acceptanceCriteriaIndexes": [
+      5,
+      6
+    ],
+    "steps": [
+      "Open the home page",
+      "Reserve a flavor with the name Ana Pérez, the phone 912345678, the flavor Beterraga y Cacao, quantity 1 and a delivery date tomorrow, and press the reserve button",
+      "Reserve a flavor with an empty name, the phone 912345678, the flavor Beterraga y Cacao, quantity 1 and a delivery date two days from today, and press the reserve button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Reservar"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "wa.me"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "wa.me"
+      }
+    ]
+  }
+}

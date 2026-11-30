@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T05:29:27.104Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Tarta individual Beterraga y Cacao 90 g…\"",
+        "target": {
+          "role": "link",
+          "name": "Tarta individual Beterraga y Cacao 90 g Beterraga y Cacao Beterraga asada, cacao, almendra, mantequilla, huevo, azúcar"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "portada-y-sabores.e2e.ts::portada-y-sabores",
+      "targetId": "web",
+      "instructionDigest": "a80725af39a1b7c96c23c42fb232e3d9783d0b41e1e393413ac5bfcc9283d12c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"Beterraga y Cacao\" card on the home page; the flavor detail page opened showing heading \"Beterraga y Cacao\", 90 g, description and ingredients (beterraga asada, cacao, almendra, mantequilla, huevo, azúcar). URL is /sabores/matcha-y-yuzu.",
+    "startPath": "/",
+    "endPath": "/sabores/matcha-y-yuzu",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Volver a la colección"
+      },
+      {
+        "role": "image",
+        "name": "Tarta Beterraga y Cacao de Komorebi Aireado"
+      },
+      {
+        "text": "Sabor de temporada"
+      },
+      {
+        "text": "Elaboración artesanal"
+      },
+      {
+        "text": "Un bocado terroso y profundo: beterraga asada y cacao sobre una base de almendra."
+      },
+      {
+        "text": "Ingredientes"
+      },
+      {
+        "role": "link",
+        "name": "Reservar este sabor"
+      },
+      {
+        "role": "link",
+        "name": "Ver toda la colección"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Pastelería botánica"
+      },
+      {
+        "role": "heading",
+        "name": "Pastelería de verduras, ligera y artesanal."
+      },
+      {
+        "text": "Porciones individuales de 90 g con una textura aireada fua-fua. Elaboraciones conscientes que celebran la huerta: beterraga, zapallo, zanahoria y otras verduras de temporada."
+      },
+      {
+        "role": "button",
+        "name": "Reservar por WhatsApp"
+      },
+      {
+        "role": "button",
+        "name": "Ir a tienda online"
+      },
+      {
+        "role": "image",
+        "name": "Porción individual de pastelería de verduras en capas sobre un plato de cerámica crema, con sombras de hojas"
+      },
+      {
+        "text": "Verduras de temporada"
+      },
+      {
+        "text": "Selección natural"
+      }
+    ],
+    "endWaitMs": 10946,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

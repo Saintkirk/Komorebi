@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "reserva-valida",
+    "kind": "interactive",
+    "goal": "Completar una reserva válida y ver su confirmación con resumen y enlace a WhatsApp",
+    "requirementIndexes": [
+      5,
+      6,
+      7
+    ],
+    "acceptanceCriteriaIndexes": [
+      4,
+      7
+    ],
+    "steps": [
+      "Open the home page",
+      "Reserve a flavor with the name Ana Pérez, the phone 912345678, the flavor Beterraga y Cacao, quantity 2 and a delivery date two days from today, and press the reserve button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Reservar"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ana Pérez"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "wa.me"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "copy-verduras",
+    "kind": "interactive",
+    "goal": "El hero, los valores, cómo funciona, la filosofía y el footer mencionan verduras",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Open the Filosofía section",
+      "Open the Cómo funciona section"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "verduras"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "verduras de temporada"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "verduras frescas"
+      }
+    ]
+  }
+}

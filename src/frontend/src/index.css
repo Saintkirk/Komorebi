@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 800;
+  font-style: normal;
+}
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", serif;
+    --font-body: "General Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --radius: 0.5rem;
+
+    /* Warm off-white paper ground */
+    --background: 0.972 0.011 88;
+    --foreground: 0.255 0.026 145;
+
+    /* Cards lift to a brighter warm cream */
+    --card: 0.988 0.007 90;
+    --card-foreground: 0.255 0.026 145;
+    --popover: 0.988 0.007 90;
+    --popover-foreground: 0.255 0.026 145;
+
+    /* Deep forest green — pill buttons, primary marks */
+    --primary: 0.335 0.055 152;
+    --primary-foreground: 0.972 0.011 88;
+
+    --secondary: 0.925 0.02 92;
+    --secondary-foreground: 0.3 0.03 145;
+    --muted: 0.938 0.016 90;
+    --muted-foreground: 0.48 0.024 135;
+
+    /* Sage green accent */
+    --accent: 0.762 0.045 138;
+    --accent-foreground: 0.255 0.026 145;
+
+    --destructive: 0.53 0.15 32;
+    --destructive-foreground: 0.972 0.011 88;
+
+    --success: 0.52 0.09 150;
+    --success-foreground: 0.972 0.011 88;
+    --warning: 0.78 0.115 78;
+    --warning-foreground: 0.28 0.04 78;
+
+    --border: 0.892 0.018 92;
+    --input: 0.892 0.018 92;
+    --ring: 0.335 0.055 152;
+
+    /* Botanical chart tones */
+    --chart-1: 0.55 0.09 148;
+    --chart-2: 0.72 0.07 130;
+    --chart-3: 0.78 0.09 82;
+    --chart-4: 0.6 0.11 42;
+    --chart-5: 0.66 0.08 20;
+
+    --sidebar: 0.955 0.015 90;
+    --sidebar-foreground: 0.255 0.026 145;
+    --sidebar-primary: 0.335 0.055 152;
+    --sidebar-primary-foreground: 0.972 0.011 88;
+    --sidebar-accent: 0.925 0.02 92;
+    --sidebar-accent-foreground: 0.3 0.03 145;
+    --sidebar-border: 0.892 0.018 92;
+    --sidebar-ring: 0.335 0.055 152;
+
+    /* Extra design tokens */
+    --gradient-sage: linear-gradient(
+      180deg,
+      oklch(0.985 0.008 92),
+      oklch(0.955 0.018 92)
+    );
+    --shadow-soft-color: 0.32 0.03 145;
+  }
+
+  .dark {
+    --background: 0.195 0.02 150;
+    --foreground: 0.93 0.012 92;
+    --card: 0.235 0.022 150;
+    --card-foreground: 0.93 0.012 92;
+    --popover: 0.235 0.022 150;
+    --popover-foreground: 0.93 0.012 92;
+
+    --primary: 0.78 0.06 140;
+    --primary-foreground: 0.195 0.02 150;
+
+    --secondary: 0.285 0.024 150;
+    --secondary-foreground: 0.86 0.012 92;
+    --muted: 0.285 0.024 150;
+    --muted-foreground: 0.66 0.016 135;
+
+    --accent: 0.6 0.06 138;
+    --accent-foreground: 0.93 0.012 92;
+
+    --destructive: 0.62 0.15 30;
+    --destructive-foreground: 0.93 0.012 92;
+
+    --success: 0.7 0.09 150;
+    --success-foreground: 0.195 0.02 150;
+    --warning: 0.8 0.11 80;
+    --warning-foreground: 0.195 0.02 80;
+
+    --border: 0.32 0.024 150;
+    --input: 0.32 0.024 150;
+    --ring: 0.78 0.06 140;
+
+    --chart-1: 0.7 0.09 148;
+    --chart-2: 0.76 0.07 130;
+    --chart-3: 0.8 0.09 82;
+    --chart-4: 0.68 0.11 42;
+    --chart-5: 0.72 0.08 20;
+
+    --sidebar: 0.235 0.022 150;
+    --sidebar-foreground: 0.93 0.012 92;
+    --sidebar-primary: 0.78 0.06 140;
+    --sidebar-primary-foreground: 0.195 0.02 150;
+    --sidebar-accent: 0.285 0.024 150;
+    --sidebar-accent-foreground: 0.86 0.012 92;
+    --sidebar-border: 0.32 0.024 150;
+    --sidebar-ring: 0.78 0.06 140;
+
+    --gradient-sage: linear-gradient(
+      180deg,
+      oklch(0.235 0.022 150),
+      oklch(0.205 0.02 150)
+    );
+    --shadow-soft-color: 0.1 0.02 150;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "ss01", "cv01";
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+    font-optical-sizing: auto;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .label-eyebrow {
+    @apply font-body text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground;
+  }
+
+  .bg-gradient-sage {
+    background-image: var(--gradient-sage);
+  }
+
+  /* Soft dappled-light texture: layered radial highlights like leaves over sun */
+  .texture-dappled {
+    background-image: radial-gradient(
+        60% 50% at 18% 12%,
+        oklch(0.94 0.03 130 / 0.5) 0%,
+        transparent 60%
+      ),
+      radial-gradient(
+        45% 45% at 82% 8%,
+        oklch(0.93 0.035 75 / 0.42) 0%,
+        transparent 55%
+      ),
+      radial-gradient(
+        50% 60% at 70% 90%,
+        oklch(0.9 0.03 150 / 0.35) 0%,
+        transparent 60%
+      );
+  }
+
+  .hairline {
+    @apply border-t border-border/70;
+  }
+}
